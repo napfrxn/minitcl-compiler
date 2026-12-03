@@ -1,0 +1,14 @@
+# Entornos virtuales y compilación Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Caché de pruebas y artefactos generados por SLY
+.pytest_cache/
+parser.out
+parsetab.py
